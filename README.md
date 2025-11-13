@@ -1,5 +1,5 @@
 # AI Reasoning Portfolio – Priyanka Agarwal
-This repository includes samples of my AI reasoning and annotation work.
+This repository includes samples of my AI reasoning, refinement, and prompting work.
 Each file demonstrates structured thinking, principle-based problem-solving, and prompt design for model training and evaluation.
 ## Files
 - sample1_cybersecurity_ai_refinement_framework.pdf – Transforming a panic-trigger cybersecurity alert into calm, structured guidance grounded in both technical accuracy and psychological safety.
